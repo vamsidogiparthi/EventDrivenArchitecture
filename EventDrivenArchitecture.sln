@@ -1,0 +1,69 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{C73E1B25-6468-4A8C-92F4-98D71CE57640}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PizzaOrderingService", "PizzaOrderingService", "{2B83971A-1679-470F-ACE2-4F34C92BDCF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaOrdering.API", "PizzaOrderingService\PizzaOrdering.API\PizzaOrdering.API.csproj", "{56751299-5B3E-4EAA-9800-F1940B8F0C8D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PizzaPreparationService", "PizzaPreparationService", "{5210C407-FF85-460C-BE45-39027F45EE09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaPreparationService.Subscriber", "PizzaPreparationService\PizzaPreparationService.Subscriber\PizzaPreparationService.Subscriber.csproj", "{CD4C638B-7E4A-47C7-B6E0-2C009022B556}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PizzaDeliveryService", "PizzaDeliveryService", "{3E7DF870-A437-4DDA-B075-A9E3AD90D7B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaDeliveryService.Subscriber", "PizzaDeliveryService\PizzaDeliveryService.Subscriber\PizzaDeliveryService.Subscriber.csproj", "{1BF17AE3-2A42-45CC-9C5D-8EA668C4947A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common.Messaging", "Common\Common.Messaging\Common.Messaging.csproj", "{72B5CBA5-7676-43BA-8258-6BACCE5F3D6B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		LICENSE.txt = LICENSE.txt
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56751299-5B3E-4EAA-9800-F1940B8F0C8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56751299-5B3E-4EAA-9800-F1940B8F0C8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56751299-5B3E-4EAA-9800-F1940B8F0C8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56751299-5B3E-4EAA-9800-F1940B8F0C8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD4C638B-7E4A-47C7-B6E0-2C009022B556}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD4C638B-7E4A-47C7-B6E0-2C009022B556}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD4C638B-7E4A-47C7-B6E0-2C009022B556}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD4C638B-7E4A-47C7-B6E0-2C009022B556}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BF17AE3-2A42-45CC-9C5D-8EA668C4947A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BF17AE3-2A42-45CC-9C5D-8EA668C4947A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BF17AE3-2A42-45CC-9C5D-8EA668C4947A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BF17AE3-2A42-45CC-9C5D-8EA668C4947A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72B5CBA5-7676-43BA-8258-6BACCE5F3D6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72B5CBA5-7676-43BA-8258-6BACCE5F3D6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72B5CBA5-7676-43BA-8258-6BACCE5F3D6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72B5CBA5-7676-43BA-8258-6BACCE5F3D6B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2B83971A-1679-470F-ACE2-4F34C92BDCF3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{56751299-5B3E-4EAA-9800-F1940B8F0C8D} = {2B83971A-1679-470F-ACE2-4F34C92BDCF3}
+		{5210C407-FF85-460C-BE45-39027F45EE09} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{CD4C638B-7E4A-47C7-B6E0-2C009022B556} = {5210C407-FF85-460C-BE45-39027F45EE09}
+		{3E7DF870-A437-4DDA-B075-A9E3AD90D7B8} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1BF17AE3-2A42-45CC-9C5D-8EA668C4947A} = {3E7DF870-A437-4DDA-B075-A9E3AD90D7B8}
+		{72B5CBA5-7676-43BA-8258-6BACCE5F3D6B} = {C73E1B25-6468-4A8C-92F4-98D71CE57640}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {890BB677-0D31-4026-A189-5BE37C22B60A}
+	EndGlobalSection
+EndGlobal
