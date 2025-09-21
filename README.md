@@ -34,4 +34,4 @@ This repository contains a starter template for building a microservice with Eve
 
 
 ## Conclusion:
-To learn more about Event Driven Architecture, Minimal APIs, and the technologies used in this project. Please refer to https://medium.com/@vamsidogiparthi/learn-microservice-internal-architectures-part-1-vertical-slice-6083cc4b36a4.
+To learn more about Event Driven Architecture, Minimal APIs, and the technologies used in this project. Please refer to https://medium.com/@vamsidogiparthi/learn-microservice-internal-architectures-part-2-event-driven-a7be33042708.
