@@ -1,0 +1,22 @@
+services:
+  pizzaordering.api:
+    image: ${DOCKER_REGISTRY-}pizzaorderingapi
+    build:
+      context: .
+      dockerfile: PizzaOrderingService/PizzaOrdering.API/Dockerfile
+  
+  pizzaorder_db:
+    image: postgres:latest
+    
+  messageBroker:
+    image: rabbitmq:4-management
+
+  pizzapreparationservice.subscriber:
+    image: ${DOCKER_REGISTRY-}pizzapreparationservicesubscriber
+    build:
+      context: .
+      dockerfile: PizzaPreparationService/PizzaPreparationService.Subscriber/Dockerfile
+
+volumes:
+    pizzaorderdbdata:
+    

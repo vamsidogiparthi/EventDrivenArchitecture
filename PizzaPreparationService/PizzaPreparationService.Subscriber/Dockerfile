@@ -13,6 +13,7 @@ FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
 COPY ["PizzaPreparationService/PizzaPreparationService.Subscriber/PizzaPreparationService.Subscriber.csproj", "PizzaPreparationService/PizzaPreparationService.Subscriber/"]
+COPY ["Common/Common.Messaging/Common.Messaging.csproj", "Common/Common.Messaging/"]
 RUN dotnet restore "./PizzaPreparationService/PizzaPreparationService.Subscriber/PizzaPreparationService.Subscriber.csproj"
 COPY . .
 WORKDIR "/src/PizzaPreparationService/PizzaPreparationService.Subscriber"
